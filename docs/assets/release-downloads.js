@@ -39,9 +39,8 @@
       }
       if (link === selected) selectedAsset = asset;
     }
-    if (!selected) {
-      status.textContent = copy('Latest release: ' + tag + '.', '最新正式版为 ' + tag + '。');
-    } else if (selectedAsset) {
+    if (!selected) return;
+    if (selectedAsset) {
       status.textContent = copy('Downloading ' + selectedAsset.name, '正在下载 ' + selectedAsset.name);
       window.location.assign(selectedAsset.browser_download_url);
     } else {

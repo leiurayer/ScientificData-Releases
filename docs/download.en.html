@@ -37,92 +37,42 @@
 </label>
 </div></header>
 <main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>Downloads</h1><p>Choose a ScientificData package for your operating system and processor. See all versions on <a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a>.</p></div></header>
-<section class="wrap downloads"><h2>Choose a package</h2><p class="download-intro">Select your architecture to download the latest release. Windows and macOS use portable ZIP files. Linux offers AppImage and DEB packages.</p>
+<section class="wrap downloads"><h2>Choose a package</h2>
 <p class="release-status" id="release-status" role="status"></p>
 <noscript><p class="note">With JavaScript turned off, choose your file from the <a href="https://github.com/leiurayer/ScientificData-Releases/releases/latest">latest GitHub release</a>.</p></noscript>
 <div class="platform-list">
   <section id="windows" class="platform" aria-labelledby="windows-heading">
-    <h3 id="windows-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg>Windows</h3>
+    <h3 id="windows-heading">Windows</h3>
     <ul class="arch-list">
-      <li>
-        <a class="package-link" href="download.en.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP">
-          <span class="package-name">64-bit Intel / AMD</span>
-          <span class="package-detail"><code>win-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP">
-          <span class="package-name">32-bit Intel / AMD</span>
-          <span class="package-detail"><code>win-x86</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP">
-          <span class="package-name">Windows on Arm</span>
-          <span class="package-detail"><code>win-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
+      <li><a class="package-link" href="download.en.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP"><span class="package-name">x64</span><span class="sr"> — Windows, 64-bit Intel / AMD, ZIP download</span><span class="availability" hidden> · unavailable</span></a></li>
+      <li><a class="package-link" href="download.en.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP"><span class="package-name">x86</span><span class="sr"> — Windows, 32-bit Intel / AMD, ZIP download</span><span class="availability" hidden> · unavailable</span></a></li>
+      <li><a class="package-link" href="download.en.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP"><span class="package-name">ARM64</span><span class="sr"> — Windows on Arm, ZIP download</span><span class="availability" hidden> · unavailable</span></a></li>
     </ul>
-    <div class="package-steps">
-      <p><strong>Portable</strong> Extract <code>*-Portable.zip</code> and run <code>ScientificData.exe</code> from the top-level folder.</p>
-    </div>
   </section>
   <section id="macos" class="platform" aria-labelledby="macos-heading">
-    <h3 id="macos-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="14" rx="2"/><path d="M8 21h8m-4-3v3M3 14h18"/></svg>macOS</h3>
+    <h3 id="macos-heading">macOS</h3>
     <ul class="arch-list">
-      <li>
-        <a class="package-link" href="download.en.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP">
-          <span class="package-name">Apple Silicon</span>
-          <span class="package-detail"><code>osx-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP">
-          <span class="package-name">Intel Mac</span>
-          <span class="package-detail"><code>osx-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
+      <li><a class="package-link" href="download.en.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP"><span class="package-name">ARM64</span><span class="sr"> — macOS, Apple silicon, ZIP download</span><span class="availability" hidden> · unavailable</span></a></li>
+      <li><a class="package-link" href="download.en.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP"><span class="package-name">x64</span><span class="sr"> — macOS, Intel processor, ZIP download</span><span class="availability" hidden> · unavailable</span></a></li>
     </ul>
-    <div class="package-steps">
-      <p><strong>App bundle</strong> Extract the <code>*-Portable.zip</code> for your Mac’s processor. Move <code>ScientificData.app</code> to <code>~/Applications</code> or another writable folder, then double-click it to open.</p>
-    </div>
   </section>
   <section id="linux" class="platform" aria-labelledby="linux-heading">
-    <h3 id="linux-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Linux</h3>
-    <ul class="arch-list">
-      <li>
-        <a class="package-link" href="download.en.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage">
-          <span class="package-name">64-bit Intel / AMD · <span class="package-format">AppImage</span></span>
-          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · unavailable</span></span>
-        </a>
+    <h3 id="linux-heading">Linux</h3>
+    <ul class="arch-list linux-packages">
+      <li class="package-row">
+        <span class="format-label">AppImage</span>
+        <a class="package-link" href="download.en.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage"><span class="package-name">x64</span><span class="sr"> — Linux, 64-bit Intel / AMD, AppImage download</span><span class="availability" hidden> · unavailable</span></a>
+        <a class="package-link" href="download.en.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage"><span class="package-name">ARM64</span><span class="sr"> — Linux, 64-bit ARM, AppImage download</span><span class="availability" hidden> · unavailable</span></a>
       </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB">
-          <span class="package-name">64-bit Intel / AMD · <span class="package-format">DEB</span></span>
-          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage">
-          <span class="package-name">64-bit ARM · <span class="package-format">AppImage</span></span>
-          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · unavailable</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="package-link" href="download.en.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB">
-          <span class="package-name">64-bit ARM · <span class="package-format">DEB</span></span>
-          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · unavailable</span></span>
-        </a>
+      <li class="package-row">
+        <span class="format-label">DEB</span>
+        <a class="package-link" href="download.en.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB"><span class="package-name">x64</span><span class="sr"> — Linux, 64-bit Intel / AMD, DEB download</span><span class="availability" hidden> · unavailable</span></a>
+        <a class="package-link" href="download.en.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB"><span class="package-name">ARM64</span><span class="sr"> — Linux, 64-bit ARM, DEB download</span><span class="availability" hidden> · unavailable</span></a>
       </li>
     </ul>
-    <div class="package-steps">
-      <p><strong>AppImage</strong> Make the downloaded <code>.AppImage</code> file executable, then run it.</p>
-      <p><strong>Debian / Ubuntu</strong> In the download folder, run <code>sudo apt install ./ScientificData-VERSION-linux-ARCH.deb</code>, replacing <code>VERSION</code> and <code>ARCH</code> with the values in the filename. Run <code>scientificdata</code> to launch the app.</p>
-    </div>
   </section>
 </div>
 <h2>System requirements</h2><p class="note">The packages include the .NET runtime. The 3D preview requires OpenGL 3.2 or OpenGL ES 3.0. On Linux, system libraries including ICU, OpenSSL and Fontconfig must also be installed.</p>
-<p class="note">ScientificData uses the <code>.nupkg</code> and <code>releases.*.json</code> files for in-app updates. For a first installation, choose one of the package types listed above.</p>
 <a class="textlink" href="guide.en.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5c4-1.2 6.5-.5 9 1 2.5-1.5 5-2.2 9-1v14c-4-1.2-6.5-.5-9 1-2.5-1.5-5-2.2-9-1Zm9 1v14"/></svg>Open your first sample file</a></section></main>
 <footer><div class="wrap foot"><a class="brand" href="index.en.html" aria-label="ScientificData home"><img src="assets/logo.svg" width="30" height="30" alt="">ScientificData</a><div><a href="guide.en.html">User guide</a><a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a></div></div></footer>
 </body>
