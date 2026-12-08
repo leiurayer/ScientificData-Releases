@@ -36,25 +36,31 @@
   </svg>
 </label>
 </div></header>
-<main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>Downloads</h1><p>Choose the ScientificData package for your operating system and processor. All release files are hosted on GitHub.</p><div class="actions"><a class="button primary" href="https://github.com/leiurayer/ScientificData-Releases/releases"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>View GitHub Releases</a></div></div></header>
-<section class="wrap downloads"><h2>Choose a package</h2><p class="download-intro">Choose a portable ZIP for Windows or macOS. For Linux, choose an AppImage or a Debian package.</p>
-<p class="release-status" id="release-status" role="status">Choose a file to download the latest release.</p>
+<main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>Downloads</h1><p>Choose a ScientificData package for your operating system and processor. See all versions on <a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a>.</p></div></header>
+<section class="wrap downloads"><h2>Choose a package</h2><p class="download-intro">Select your architecture to download the latest release. Windows and macOS use portable ZIP files. Linux offers AppImage and DEB packages.</p>
+<p class="release-status" id="release-status" role="status"></p>
 <noscript><p class="note">With JavaScript turned off, choose your file from the <a href="https://github.com/leiurayer/ScientificData-Releases/releases/latest">latest GitHub release</a>.</p></noscript>
 <div class="platform-list">
   <section id="windows" class="platform" aria-labelledby="windows-heading">
     <h3 id="windows-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg>Windows</h3>
-    <ul class="arch-list" aria-label="Processors and architecture identifiers in filenames">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>64-bit Intel / AMD</span><code>win-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="Download the latest win-x64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.en.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">64-bit Intel / AMD</span>
+          <span class="package-detail"><code>win-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>32-bit Intel / AMD</span><code>win-x86</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP" aria-label="Download the latest win-x86 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.en.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">32-bit Intel / AMD</span>
+          <span class="package-detail"><code>win-x86</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>Windows on Arm</span><code>win-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="Download the latest win-arm64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.en.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Windows on Arm</span>
+          <span class="package-detail"><code>win-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">
@@ -63,14 +69,18 @@
   </section>
   <section id="macos" class="platform" aria-labelledby="macos-heading">
     <h3 id="macos-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="14" rx="2"/><path d="M8 21h8m-4-3v3M3 14h18"/></svg>macOS</h3>
-    <ul class="arch-list" aria-label="Processors and architecture identifiers in filenames">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>Apple Silicon</span><code>osx-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="Download the latest osx-arm64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.en.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Apple Silicon</span>
+          <span class="package-detail"><code>osx-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>Intel Mac</span><code>osx-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="Download the latest osx-x64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.en.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Intel Mac</span>
+          <span class="package-detail"><code>osx-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">
@@ -79,14 +89,30 @@
   </section>
   <section id="linux" class="platform" aria-labelledby="linux-heading">
     <h3 id="linux-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Linux</h3>
-    <ul class="arch-list" aria-label="Processors and architecture identifiers in filenames">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>64-bit Intel / AMD</span><code>linux-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage" aria-label="Download the latest linux-x64 AppImage">AppImage</a> <a class="package-link" href="download.en.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB" aria-label="Download the latest linux-x64 DEB">DEB</a></span>
+        <a class="package-link" href="download.en.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage">
+          <span class="package-name">64-bit Intel / AMD · <span class="package-format">AppImage</span></span>
+          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>64-bit ARM</span><code>linux-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.en.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage" aria-label="Download the latest linux-arm64 AppImage">AppImage</a> <a class="package-link" href="download.en.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB" aria-label="Download the latest linux-arm64 DEB">DEB</a></span>
+        <a class="package-link" href="download.en.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB">
+          <span class="package-name">64-bit Intel / AMD · <span class="package-format">DEB</span></span>
+          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · unavailable</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="package-link" href="download.en.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage">
+          <span class="package-name">64-bit ARM · <span class="package-format">AppImage</span></span>
+          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · unavailable</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="package-link" href="download.en.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB">
+          <span class="package-name">64-bit ARM · <span class="package-format">DEB</span></span>
+          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · unavailable</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">

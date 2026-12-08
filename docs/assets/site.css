@@ -155,41 +155,40 @@ footer {border-top: 1px solid var(--rule);}
 .subhero .actions {margin-top: 20px;}
 .downloads,.guide {padding-block: 44px 66px;}
 .downloads h2 {margin-bottom: 20px;}
-.platform-list {border-top: 1px solid var(--rule); margin-bottom: 36px;}
+.platform-list {border-top: 1px solid var(--frame); margin: 20px 0 36px;}
 .platform {
   display: grid;
-  grid-template-columns: minmax(115px, .65fr) minmax(240px, 1.15fr) minmax(0, 2.3fr);
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-areas: "heading packages" "steps packages";
+  grid-template-rows: auto 1fr;
   align-items: start;
-  gap: 24px;
-  padding: 24px 0;
+  gap: 4px clamp(32px, 7vw, 96px);
+  padding: 20px 0;
   border-bottom: 1px solid var(--rule);
 }
-.platform h3 {display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 650; margin: 0;}
+.platform h3 {grid-area: heading; display: flex; align-items: center; gap: 10px; min-height: 46px; font-size: 1.15rem; font-weight: 650;}
 .platform h3 .icon {width: 22px; height: 22px; color: var(--muted);}
-.arch-list {list-style: none; margin: 0; padding: 0;}
-.arch-list li {display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 6px; font-size: .91rem;}
+.arch-list {grid-area: packages; list-style: none; margin: 0; padding: 0;}
 .arch-list li + li {border-top: 1px solid var(--rule);}
-.arch-info {display: grid; justify-items: start; gap: 2px;}
-.package-links {display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 4px;}
 .package-link {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  min-height: 32px;
-  padding: 3px 8px;
-  border: 1px solid var(--button-border);
-  border-radius: 4px;
-  background: var(--button-tint);
+  justify-content: space-between;
+  gap: 4px 16px;
+  min-height: 46px;
+  padding-block: 7px;
   color: var(--ink);
-  font-size: .8rem;
   line-height: 1.35;
-  font-weight: 600;
   text-decoration: none;
 }
-.package-link[href]:hover {background: var(--button-tint-hover); text-decoration: underline;}
-.package-link[data-state="missing"] {background: var(--paper); border-color: var(--rule); color: var(--muted);}
+.package-name {font-weight: 550; text-decoration: underline; text-decoration-color: var(--muted);}
+.package-link:hover .package-name,.package-link:focus-visible .package-name {text-decoration-color: currentColor; text-decoration-thickness: 2px;}
+.package-detail {color: var(--muted); font: .8rem/1.5 var(--mono);}
+.package-detail code {color: inherit; background: transparent; padding: 0; font: inherit;}
+.package-link[data-state="missing"] {color: var(--muted);}
 .release-status {margin: 8px 0 18px;}
-.release-status a {color: var(--ink);}
-.arch-list code {white-space: nowrap;}
+.release-status:empty {margin: 0;}
+.package-steps {grid-area: steps; max-width: 48ch; font-size: .95rem;}
 .package-steps p + p {margin-top: 8px;}
 .package-steps strong {color: var(--ink); font-weight: 600;}
 code {font: .89em/1.5 var(--mono);}
@@ -244,7 +243,6 @@ code {background: var(--paper); color: var(--ink); padding: .14em .33em; border-
  .feature-grid article + article {padding-left: 20px;}
  .plate-foot {padding-inline: 8px;}
  .switch label {padding-inline: 7px;}
- .platform {grid-template-columns: 100px minmax(190px,.95fr) minmax(0,1.8fr); gap: 16px;}
 }
 @media (max-width: 760px) {
  .wrap {width: min(91%, 600px);}
@@ -268,8 +266,15 @@ code {background: var(--paper); color: var(--ink); padding: .14em .33em; border-
  .section-head {margin-bottom: 16px;}
  .guide aside {position: static; border: 0; padding: 0 0 10px; border-bottom: 1px solid var(--rule);}
  .guide aside a {display: inline-block; margin-right: 14px;}
- .platform {grid-template-columns: 1fr; gap: 12px; padding-block: 20px;}
- .arch-list {width: min(100%, 22rem);}
+ .platform {
+   grid-template-columns: minmax(5.8rem, .38fr) minmax(0, 1fr);
+   grid-template-areas: "heading packages" "steps steps";
+   grid-template-rows: auto auto;
+   gap: 12px clamp(10px, 3vw, 24px);
+ }
+ .platform h3 {gap: 6px; font-size: 1rem;}
+ .platform h3 .icon {width: 17px; height: 17px;}
+ .package-steps {max-width: none;}
  .subhero .wrap {padding-block: 32px;}
 }
 @media (max-width: 900px) {
@@ -292,6 +297,7 @@ code {background: var(--paper); color: var(--ink); padding: .14em .33em; border-
  .repo {grid-area: 2 / 3; justify-self: end; margin: 0;}
 }
 @media (max-width: 490px) {
+ .package-link {flex-direction: column; align-items: start; justify-content: center;}
  .systems {column-gap: 12px;}
  .systems li + li {margin-left: 0; padding-left: 0; border: 0;}
  .topinner {column-gap: 6px;}

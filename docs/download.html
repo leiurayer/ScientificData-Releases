@@ -36,25 +36,31 @@
   </svg>
 </label>
 </div></header>
-<main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>下载</h1><p>按操作系统和处理器架构选择 ScientificData 发行包。所有文件由 GitHub Releases 提供。</p><div class="actions"><a class="button primary" href="https://github.com/leiurayer/ScientificData-Releases/releases"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>查看 GitHub Releases</a></div></div></header>
-<section class="wrap downloads"><h2>选择发行包</h2><p class="download-intro">Windows 和 macOS 使用便携 ZIP 包。Linux 可选择 AppImage 或 DEB 包。</p>
-<p class="release-status" id="release-status" role="status">选择文件格式即可下载最新正式版。</p>
+<main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>下载</h1><p>按操作系统和处理器架构选择 ScientificData 发行包。所有版本均可在 <a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a> 查看。</p></div></header>
+<section class="wrap downloads"><h2>选择发行包</h2><p class="download-intro">点击架构名称即可下载最新正式版。Windows 和 macOS 提供便携 ZIP，Linux 提供 AppImage 和 DEB。</p>
+<p class="release-status" id="release-status" role="status"></p>
 <noscript><p class="note">浏览器关闭了 JavaScript，可前往 <a href="https://github.com/leiurayer/ScientificData-Releases/releases/latest">GitHub 最新正式版</a>选择对应文件。</p></noscript>
 <div class="platform-list">
   <section id="windows" class="platform" aria-labelledby="windows-heading">
     <h3 id="windows-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></svg>Windows</h3>
-    <ul class="arch-list" aria-label="处理器与文件名中的架构标识">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>Intel / AMD 64 位</span><code>win-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="下载最新版 win-x64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.html?package=win-x64-Portable.zip" data-rid="win-x64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Intel / AMD 64 位</span>
+          <span class="package-detail"><code>win-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>Intel / AMD 32 位</span><code>win-x86</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP" aria-label="下载最新版 win-x86 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.html?package=win-x86-Portable.zip" data-rid="win-x86" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Intel / AMD 32 位</span>
+          <span class="package-detail"><code>win-x86</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>Windows on Arm</span><code>win-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="下载最新版 win-arm64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.html?package=win-arm64-Portable.zip" data-rid="win-arm64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Windows on Arm</span>
+          <span class="package-detail"><code>win-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">
@@ -63,14 +69,18 @@
   </section>
   <section id="macos" class="platform" aria-labelledby="macos-heading">
     <h3 id="macos-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="14" rx="2"/><path d="M8 21h8m-4-3v3M3 14h18"/></svg>macOS</h3>
-    <ul class="arch-list" aria-label="处理器与文件名中的架构标识">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>Apple Silicon</span><code>osx-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="下载最新版 osx-arm64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.html?package=osx-arm64-Portable.zip" data-rid="osx-arm64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Apple Silicon</span>
+          <span class="package-detail"><code>osx-arm64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>Intel Mac</span><code>osx-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP" aria-label="下载最新版 osx-x64 ZIP">ZIP</a></span>
+        <a class="package-link" href="download.html?package=osx-x64-Portable.zip" data-rid="osx-x64" data-suffix="-Portable.zip" data-format="ZIP">
+          <span class="package-name">Intel Mac</span>
+          <span class="package-detail"><code>osx-x64</code> · <span class="package-format">ZIP</span><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">
@@ -79,14 +89,30 @@
   </section>
   <section id="linux" class="platform" aria-labelledby="linux-heading">
     <h3 id="linux-heading"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Linux</h3>
-    <ul class="arch-list" aria-label="处理器与文件名中的架构标识">
+    <ul class="arch-list">
       <li>
-        <span class="arch-info"><span>Intel / AMD 64 位</span><code>linux-x64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage" aria-label="下载最新版 linux-x64 AppImage">AppImage</a> <a class="package-link" href="download.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB" aria-label="下载最新版 linux-x64 DEB">DEB</a></span>
+        <a class="package-link" href="download.html?package=linux-x64.AppImage" data-rid="linux-x64" data-suffix=".AppImage" data-format="AppImage">
+          <span class="package-name">Intel / AMD 64 位 · <span class="package-format">AppImage</span></span>
+          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
       <li>
-        <span class="arch-info"><span>ARM 64 位</span><code>linux-arm64</code></span>
-        <span class="package-links"><a class="package-link" href="download.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage" aria-label="下载最新版 linux-arm64 AppImage">AppImage</a> <a class="package-link" href="download.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB" aria-label="下载最新版 linux-arm64 DEB">DEB</a></span>
+        <a class="package-link" href="download.html?package=linux-x64.deb" data-rid="linux-x64" data-suffix=".deb" data-format="DEB">
+          <span class="package-name">Intel / AMD 64 位 · <span class="package-format">DEB</span></span>
+          <span class="package-detail"><code>linux-x64</code><span class="availability" hidden> · 暂缺</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="package-link" href="download.html?package=linux-arm64.AppImage" data-rid="linux-arm64" data-suffix=".AppImage" data-format="AppImage">
+          <span class="package-name">ARM 64 位 · <span class="package-format">AppImage</span></span>
+          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · 暂缺</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="package-link" href="download.html?package=linux-arm64.deb" data-rid="linux-arm64" data-suffix=".deb" data-format="DEB">
+          <span class="package-name">ARM 64 位 · <span class="package-format">DEB</span></span>
+          <span class="package-detail"><code>linux-arm64</code><span class="availability" hidden> · 暂缺</span></span>
+        </a>
       </li>
     </ul>
     <div class="package-steps">
@@ -96,7 +122,7 @@
   </section>
 </div>
 <h2>运行环境</h2><p class="note">自包含发行包附带 .NET 运行时。三维预览需要 OpenGL 3.2 或 OpenGL ES 3.0。Linux 还需系统提供 ICU、OpenSSL、Fontconfig 等运行库。</p>
-<p class="note">发行页中的 <code>.nupkg</code> 和 <code>releases.*.json</code> 供应用内更新使用。首次安装请选择上表中的文件类型。</p>
+<p class="note">发行页中的 <code>.nupkg</code> 和 <code>releases.*.json</code> 供应用内更新使用。首次安装请使用上方的发行包。</p>
 <a class="textlink" href="guide.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5c4-1.2 6.5-.5 9 1 2.5-1.5 5-2.2 9-1v14c-4-1.2-6.5-.5-9 1-2.5-1.5-5-2.2-9-1Zm9 1v14"/></svg>打开第一个示例文件</a></section></main>
 <footer><div class="wrap foot"><a class="brand" href="index.html" aria-label="ScientificData 主页"><img src="assets/logo.svg" width="30" height="30" alt="">ScientificData</a><div><a href="guide.html">使用说明</a><a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a></div></div></footer>
 </body>

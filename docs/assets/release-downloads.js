@@ -28,15 +28,13 @@
     for (const link of links) {
       const asset = findAsset(release, packageKey(link));
       const {format, rid} = link.dataset;
+      const availability = link.querySelector('.availability');
+      if (availability) availability.hidden = Boolean(asset);
       if (asset) {
         link.title = asset.name;
-        link.setAttribute('aria-label', copy('Download ' + asset.name, '下载 ' + asset.name));
-        link.textContent = format;
         link.dataset.state = 'ready';
       } else {
         link.title = copy('No ' + rid + ' ' + format + ' in ' + tag, tag + ' 缺少 ' + rid + ' 的 ' + format + ' 包');
-        link.setAttribute('aria-label', link.title);
-        link.textContent = copy(format + ' · unavailable', format + ' · 暂缺');
         link.dataset.state = 'missing';
       }
       if (link === selected) selectedAsset = asset;
