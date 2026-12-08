@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>User guide · ScientificData</title>
+  <meta name="description" content="Open a sample matrix in ScientificData, explore its heatmap, surface and row profile, then export a slice or save a plot.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <link rel="alternate" hreflang="zh-CN" href="guide.html">
+  <link rel="alternate" hreflang="en" href="guide.en.html">
+  <script src="assets/language.js"></script>
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap topinner"><a class="brand" href="index.en.html" aria-label="ScientificData home"><img src="assets/logo.svg" width="30" height="30" alt="">ScientificData</a>
+<nav aria-label="Main navigation"><a href="index.en.html">Home</a><a href="download.en.html">Downloads</a><a href="guide.en.html" aria-current="page">User guide</a><a href="https://github.com/leiurayer/ScientificData-Releases/issues" aria-label="Feedback on GitHub Issues">Feedback</a></nav>
+<a class="repo" href="https://github.com/leiurayer/ScientificData-Releases" aria-label="ScientificData releases repository on GitHub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.3-4.3-2.1-6-2.6M15 22v-3.4c0-.9-.3-1.5-.8-1.9 2.7-.3 5.5-1.3 5.5-6a4.5 4.5 0 0 0-1.2-3.1c.1-.4.5-1.7-.1-3.1 0 0-1-.3-3.2 1.2a11 11 0 0 0-5.8 0C7.2 4.2 6 4.5 6 4.5c-.6 1.4-.2 2.7-.1 3.1a4.5 4.5 0 0 0-1.2 3.1c0 4.7 2.8 5.7 5.5 6-.5.4-.9 1.2-.9 2V22"/></svg><span>GitHub</span></a>
+<a class="language-link" href="guide.html?lang=zh-CN" hreflang="zh-CN" lang="zh-CN">中文</a>
+<label class="theme-picker" hidden>
+  <span class="sr">Site theme</span>
+  <svg class="appearance-icon" viewBox="0 0 20 20" aria-hidden="true" fill="none">
+    <circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.4"/>
+    <path d="M10 3.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/>
+  </svg>
+  <select id="theme-mode">
+    <option value="system">System</option>
+    <option value="light">Light</option>
+    <option value="dark">Dark</option>
+  </select>
+  <svg class="disclosure-icon" viewBox="0 0 12 12" aria-hidden="true" fill="none">
+    <path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.4"/>
+  </svg>
+</label>
+</div></header>
+<main id="main" tabindex="-1"><header class="subhero"><div class="wrap"><h1>User guide</h1><p>Explore the sample matrix from the home page. Inspect its values, plot a profile through its central row and save the result.</p></div></header>
+<div class="guide wrap"><aside><h2>On this page</h2><nav aria-label="Guide contents">
+<a href="#open">Open the sample</a><a href="#views">Switch views</a><a href="#slice">Adjust the slice</a><a href="#export">Save your results</a><a href="#feedback">Feedback</a></nav></aside>
+<article><section id="open"><h2>Open the sample</h2>
+<div class="sample"><div><strong>peaks.npy</strong><small>129 × 129 · float32 · synthetic intensity field</small></div><a class="button secondary" href="assets/peaks.npy" download><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download sample data</a></div>
+<ol><li>Start ScientificData, click “Open file” and select the downloaded <code>peaks.npy</code> file.</li><li>Select the array in the Data tree. Check that its shape is <code>129 × 129</code> in the Properties panel, then switch to “Table” to inspect the values in each row and column.</li></ol>
+<p>The column index gives the X coordinate and the row index gives the Y coordinate. Both run from 0 to 128. The sample intensities are normalized to the range 0–1.</p></section>
+<section id="views"><h2>Switch views</h2>
+<figure class="plate">
+<figcaption><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/></svg><strong>peaks.npy</strong></span><small>129 × 129 · float32</small></figcaption>
+<div class="plot-area">
+<a class="plate-image screenshot-link surface" href="assets/guide-surface-en-light.webp" title="View full size">
+  <picture>
+    <source data-dark-plot media="(prefers-color-scheme: dark)" srcset="assets/guide-surface-en-dark.webp">
+    <img src="assets/guide-surface-en-light.webp" width="1860" height="1170" alt="ScientificData showing the peaks.npy matrix as a 3D surface">
+  </picture>
+</a>
+<a class="plate-image screenshot-link contour" href="assets/guide-contour-en-light.webp" title="View full size">
+  <picture>
+    <source data-dark-plot media="(prefers-color-scheme: dark)" srcset="assets/guide-contour-en-dark.webp">
+    <img src="assets/guide-contour-en-light.webp" width="1860" height="1170" alt="ScientificData showing the peaks.npy matrix as contour lines in the 3D preview">
+  </picture>
+</a>
+<a class="plate-image screenshot-link profile" href="assets/guide-profile-en-light.webp" title="View full size">
+  <picture>
+    <source data-dark-plot media="(prefers-color-scheme: dark)" srcset="assets/guide-profile-en-dark.webp">
+    <img src="assets/guide-profile-en-light.webp" width="1240" height="780" alt="ScientificData showing the profile of row 64 of peaks.npy across columns 0 to 128">
+  </picture>
+</a>
+</div>
+<div class="plate-foot"><span class="figure-note">Click the screenshot to enlarge</span><fieldset class="switch"><legend class="sr">Choose a view of the sample data</legend><input type="radio" id="view-surface" name="view" value="surface" checked><label for="view-surface"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m2 15 6-9 4 5 3-8 7 12-10 6zM8 6l4 15 3-18"/></svg>Surface</label><input type="radio" id="view-contour" name="view" value="contour"><label for="view-contour"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c0-6 6-9 12-8 7 1 7 11 4 14-4 4-16 4-16-6Z"/><path d="M7 12c0-3 4-6 7-5 4 1 5 6 2 9-3 2-9 1-9-4Z"/></svg>Contours</label><input type="radio" id="view-profile" name="view" value="profile"><label for="view-profile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v17h18M5 16l4-4 3 2 4-8 4 3"/></svg>Row profile</label></fieldset></div>
+</figure>
+<ul><li><strong>Heatmap.</strong> Select “Heatmap” to locate the peaks and compare their intensities by color.</li>
+<li><strong>Row profile.</strong> Click “Row profile” and set “Source row” to <code>64</code> to see how intensity varies across the center row.</li>
+<li><strong>Surface and contours.</strong> Open “3D preview” and choose “Surface” or “Contour plot”. Drag with the left mouse button to rotate, scroll to zoom and double-click the plot to reset the view.</li></ul></section>
+<section id="slice"><h2>Adjust the slice</h2><p>Open “View settings”. Set the row and column ranges to 32–96, set the sampling interval to 1, then click “Apply”. The slice contains 65 samples along each axis. Switch back to “Heatmap” to examine the center of the matrix.</p>
+<p>For data with a time or depth dimension, choose which axes to display as rows and columns. Use the sliders or index fields for the remaining dimensions to move between layers.</p></section>
+<section id="export"><h2>Save your results</h2><ul><li><strong>Save an image.</strong> In the heatmap or row profile, open “Export plot” and choose “Save PNG” to preserve the current view and colors.</li><li><strong>Export the values.</strong> Click “Export data” and choose “Current slice”. Select an output format such as CSV or NPY and a path for the new file. Review the starting indices, sample counts and strides, then click “Write file”.</li></ul></section>
+<section id="feedback">
+  <h2>Feedback</h2>
+  <p>If a file fails to open, a plot looks wrong or you have a feature request, search the existing GitHub issues or open a new one. When reporting a problem, include your ScientificData version, operating system, processor architecture and the steps to reproduce it.</p>
+  <a class="button secondary feedback-link" href="https://github.com/leiurayer/ScientificData-Releases/issues">Open GitHub Issues</a>
+</section></article></div></main>
+<footer><div class="wrap foot"><a class="brand" href="index.en.html" aria-label="ScientificData home"><img src="assets/logo.svg" width="30" height="30" alt="">ScientificData</a><div><a href="guide.en.html">User guide</a><a href="https://github.com/leiurayer/ScientificData-Releases/releases">GitHub Releases</a></div></div></footer>
+</body>
+</html>
